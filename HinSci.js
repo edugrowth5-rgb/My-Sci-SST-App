@@ -45,6 +45,8 @@ function loadChapter(num) {
     else if(num === 6) { quizData = typeof HinGeoCh2Data !== 'undefined' ? HinGeoCh2Data : []; }
     else if(num === 7) { quizData = typeof HinGeoCh3Data !== 'undefined' ? HinGeoCh3Data : []; }
     else if(num === 8) { quizData = typeof HinGeoCh4Data !== 'undefined' ? HinGeoCh4Data : []; }
+    else if(num === 9) { quizData = typeof HinGeoCh5Data !== 'undefined' ? HinGeoCh5Data : []; }
+
     
     curIdx = 0;
     score = 0;
