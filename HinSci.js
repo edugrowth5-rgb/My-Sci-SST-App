@@ -50,9 +50,7 @@ function loadChapter(num) {
     else if(num === 11) { quizData = typeof HinGeoCh7Data !== 'undefined' ? HinGeoCh7Data : []; }
     else if(num === 12) { quizData = typeof HinSciCh5Data !== 'undefined' ? HinSciCh5Data : []; }
     else if(num === 13) { quizData = typeof HinSciCh6Data !== 'undefined' ? HinSciCh6Data : []; }
-
-
-
+    else if(num === 14) { quizData = typeof HinSciCh7Data !== 'undefined' ? HinSciCh7Data : []; }
 
     
     curIdx = 0;
