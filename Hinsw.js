@@ -15,6 +15,7 @@ const urlsToCache = [
   './HinSciCh7.js',
   './HinSciCh8.js',
   './HinSciCh9.js',
+  './HinSciCh10.js',
   'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css'
 ];
 
